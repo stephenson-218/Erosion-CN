@@ -50,8 +50,8 @@ struct PowerTelemetryView: View {
     @State private var thermalEvents: [ThermalTelemetryEvent] = []
     @State private var liveThermalState: ProcessInfo.ThermalState = ProcessInfo.processInfo.thermalState
 
-    private static let powerlogDir = "/private/var/containers/Shared/SystemGroup/systemgroup.com.apple.powerlog/Library/BatteryLife"
-    private static let powerlogDBPath = "/private/var/containers/Shared/SystemGroup/systemgroup.com.apple.powerlog/Library/BatteryLife/CurrentPowerlog.PLSQL"
+    private static let powerlogDir = "/private/var/containers/Shared/SystemGroup/C86AABFE-C654-41CB-98D4-1454DFAF6266/Library/BatteryLife"
+    private static let powerlogDBPath = "/private/var/containers/Shared/SystemGroup/C86AABFE-C654-41CB-98D4-1454DFAF6266/Library/BatteryLife/CurrentPowerlog.PLSQL"
     private static let telemetryQueue = DispatchQueue(label: "com.erosion.telemetry.powerlog", qos: .userInitiated)
 
     var body: some View {
